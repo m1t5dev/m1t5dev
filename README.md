@@ -16,13 +16,6 @@
 | <img src="https://raw.githubusercontent.com/karps-games/mk-skin-studio/main/public/logo.png" width="40"> | **[MK Skin Studio](https://github.com/karps-games/mk-skin-studio)**<br>Paint Mario Kart Wii characters in 3D and export them as a mod. | [Download](https://github.com/karps-games/mk-skin-studio/releases/latest) |
 | <img src="https://raw.githubusercontent.com/karps-games/.github/main/profile/assets/mk-launcher.png" width="40"> | **MK Launcher**<br>Play Mario Kart Wii online on PC in 4K. | Coming soon |
 | | **Karps Engine**<br>The Dolphin based engine that powers MK Launcher. | Coming soon |
-| | **Chengess**<br>Change the pieces and the board on chess.com and lichess.org. | Coming soon |
-
-### Products
-
-| | Product | |
-|---|---|---|
-| <img src="assets/karpsmusic.png" width="40"> | **[KarpsMusic](https://karpsmusic.com)**<br>Audio effects studio in the browser. | [Open](https://karpsmusic.com) |
 
 ### Stack
 
